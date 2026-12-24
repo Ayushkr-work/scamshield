@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "description": "ScamShield rule engine + Gemini explanation API",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "server.js",
+  "name": "scamshield-backend",
+  "private": true,
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "test": "node --test tests/rules.test.js"
+  },
+  "version": "1.0.0"
+}
