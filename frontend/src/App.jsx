@@ -30,21 +30,21 @@ const RED_FLAG_GUIDE = [
 function ShieldIcon({ size = 26 }) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
-      <path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z" fill="rgba(34,211,238,.15)" stroke="#22d3ee" strokeWidth="1.6" />
-      <path d="M8.5 12.2l2.4 2.4 4.6-4.9" stroke="#22d3ee" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z" fill="rgba(139,92,246,.18)" stroke="#8B5CF6" strokeWidth="1.6" />
+      <path d="M8.5 12.2l2.4 2.4 4.6-4.9" stroke="#EC4899" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }
 
 function ScoreGauge({ score, verdict }) {
-  const color = verdict === 'high-risk' ? '#f87171' : verdict === 'suspicious' ? '#fbbf24' : '#34d399';
+  const color = verdict === 'high-risk' ? '#FB7185' : verdict === 'suspicious' ? '#FBBF24' : '#4ADE80';
   const r = 52;
   const circumference = 2 * Math.PI * r;
   const filled = (score / 100) * circumference;
   return (
     <div className="gauge">
       <svg width="132" height="132" viewBox="0 0 132 132">
-        <circle cx="66" cy="66" r={r} fill="none" stroke="#1e293b" strokeWidth="11" />
+        <circle cx="66" cy="66" r={r} fill="none" stroke="#3B2668" strokeWidth="11" />
         <circle
           cx="66" cy="66" r={r} fill="none" stroke={color} strokeWidth="11" strokeLinecap="round"
           strokeDasharray={`${filled} ${circumference}`}
