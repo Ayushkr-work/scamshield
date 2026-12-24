@@ -1,5 +1,7 @@
 # ScamShield — AI Scam Message Detector
 
+**Live demo:** https://scamshield-lzmu.onrender.com
+
 Paste any SMS, WhatsApp message, email or job offer. ScamShield scans it for
 phishing links, fake-job funnels and fraud pressure tactics, scores the risk
 0–100, and explains every red flag in simple words — so you check **before**
@@ -109,3 +111,4 @@ npm test   # 12 rule-engine tests: fake job, bank phishing, genuine invite,
   browser extension that flags scam mail in Gmail/LinkedIn
 - Phase 3: Android app with SMS/notification scanning — automatic flag, no pasting
 - Community scam-pattern database from user reports
+
